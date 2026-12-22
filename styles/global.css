@@ -43,6 +43,11 @@ p{
     font: var(--text-sm1);
 }
 
+img{
+    max-width: 100%;
+    height: auto;
+}
+
 body{
     overflow: hidden;
 }
