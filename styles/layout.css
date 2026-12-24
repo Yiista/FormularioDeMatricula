@@ -19,7 +19,14 @@ main{
         font: var(--text-lg1);
         margin-bottom: .5rem;
     }
+
+    & span{
+        font: var(--text-sm1);
+        color: #57534E;
+        padding-bottom: 2rem;
+    }
 }
+
 
 aside{
     padding: 4rem;
